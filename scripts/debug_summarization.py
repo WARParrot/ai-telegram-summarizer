@@ -449,11 +449,11 @@ def run_debug() -> int:
         print("No valid topics produced by batch extraction.")
         return 0
 
-    merge_prompt = summarize.build_topic_merge_prompt(all_batch_topics)
+    merge_prompt = summarize.build_topic_merge_prompt(all_batch_topics, args.max_topics)
     print_title("Semantic Merge Prompt")
     print(maybe_trim(merge_prompt, args.max_prompt_chars))
 
-    merge_schema = summarize.build_topic_merge_schema()
+    merge_schema = summarize.build_topic_merge_schema(args.max_topics)
     raw_merged_object, raw_semantic_output, source = llm_provider.call_semantic_merge(
         prompt=merge_prompt,
         schema=merge_schema,

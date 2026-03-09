@@ -525,14 +525,13 @@ def build_schema(max_topics: int) -> dict[str, Any]:
 
 
 def build_prompt(chat_payload: dict[str, Any], max_topics: int) -> str:
-    min_topics = min(5, max_topics)
     chat_json = json.dumps(chat_payload, ensure_ascii=False, indent=2)
     return (
         "Ты анализируешь JSON с сообщениями из Telegram-чата и выделяешь персонализированные темы про людей.\n"
         "Стиль формулировок: очень простой разговорный русский, ироничный, вайбовый, молодёжный и прикольный.\n"
         "Пиши легко и по-человечески: короткие фразы, без канцелярита и тяжёлых конструкций.\n"
         "Допустима лёгкая ирония и сленг, но без перегиба и без кринжа.\n"
-        f"Верни {min_topics}-{max_topics} тем, без микротем и дублей.\n"
+        "Темы должно быть без микротем и дублей.\n"
         "Каждая тема должна быть вокруг конкретных участников из messages[].from: кто что предложил, сделал, спросил или отстаивал.\n"
         "Заголовок должен явно содержать имя/ник человека и его действие; избегай абстракций вроде 'Обсуждение проекта' или 'Планы на будущее'.\n"
         "В summary обязательно называй людей и их позиции/действия, а не пересказывай безлично.\n"
@@ -782,7 +781,7 @@ def rebalance_first_message_links(
     return topics
 
 
-def build_topic_merge_schema() -> dict[str, Any]:
+def build_topic_merge_schema(max_topics: int) -> dict[str, Any]:
     return {
         "type": "object",
         "properties": {
@@ -801,13 +800,14 @@ def build_topic_merge_schema() -> dict[str, Any]:
                     },
                     "required": ["title", "summary", "source_topic_indices"],
                 },
+                "maxItems": max_topics
             }
         },
         "required": ["merged_topics"],
     }
 
 
-def build_topic_merge_prompt(batch_topics: list[dict[str, Any]]) -> str:
+def build_topic_merge_prompt(batch_topics: list[dict[str, Any]], max_topics: int) -> str:
     indexed_topics: list[dict[str, Any]] = []
     for idx, topic in enumerate(batch_topics, start=1):
         indexed_topics.append(
@@ -822,12 +822,12 @@ def build_topic_merge_prompt(batch_topics: list[dict[str, Any]]) -> str:
 
     topics_json = json.dumps({"topics": indexed_topics}, ensure_ascii=False, indent=2)
     return (
-        "Слей кандидаты тем из разных батчей в единый список по смыслу.\n"
+        f"Слей кандидаты тем из разных батчей в единый список по смыслу, не больше {max_topics} тем в списке.\n"
         "Стиль формулировок: простой разговорный русский, ироничный, вайбовый и молодёжный, но читабельный.\n"
         "Правила:\n"
+        f"- Максимум {max_topics} тем в списке.\n"
         "- Сохраняй персонализацию: итоговые title и summary должны явно называть людей и их действия.\n"
         "- Объединяй дубли и почти одинаковые темы, даже если формулировки разные.\n"
-        "- Не склеивай темы только по общей абстрактной теме, если в них разные ключевые люди или разные роли людей.\n"
         "- Разные по смыслу темы не склеивай.\n"
         "- source_topic_indices должны содержать только индексы из входного списка.\n"
         "- Отвечай строго JSON по заданной схеме.\n\n"
@@ -842,6 +842,7 @@ def merge_topics_across_batches_semantic(
     chat_public_id: str,
     ollama_url: str,
     model: str,
+    max_topics: int,
 ) -> list[dict[str, Any]]:
     if not batch_topics:
         return []
@@ -849,8 +850,8 @@ def merge_topics_across_batches_semantic(
     raw_merged_object, _ = call_ollama_generate(
         ollama_url=ollama_url,
         model=model,
-        prompt=build_topic_merge_prompt(batch_topics),
-        schema=build_topic_merge_schema(),
+        prompt=build_topic_merge_prompt(batch_topics, max_topics),
+        schema=build_topic_merge_schema(max_topics),
     )
     raw_merged_topics = raw_merged_object.get("merged_topics")
     if not isinstance(raw_merged_topics, list):
@@ -1019,6 +1020,7 @@ def summarize_chat_messages(
             chat_public_id=chat_public_id,
             ollama_url=args.ollama_url,
             model=args.model,
+            max_topics=args.max_topics
         )
         LOGGER.debug(
             "semantic_topic_merge chat_id=%s source_topics=%s result_topics=%s elapsed_ms=%.1f",
