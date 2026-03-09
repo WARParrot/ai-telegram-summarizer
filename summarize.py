@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """Poll Telegram getUpdates, summarize group chats with Ollama, and post topics back."""
 
 from __future__ import annotations
@@ -1067,9 +1067,7 @@ def format_topics_text(chat_title: str, topics: list[dict[str, Any]], max_topics
 
     lines = [f"<b>#Дайджест сообщений в чатике!</b>", ""]
     for idx, topic in enumerate(selected, start=1):
-        lines.append(f"<b>{idx}. {topic['title']}</b> (<i><a href='{topic['first_message_link']}'>линк</a></i>)")
-        lines.append(topic['summary'])
-        lines.append("")
+        lines.append(f"{idx}. {topic['summary']} (<i><a href='{topic['first_message_link']}'>линк</a></i>)")
 
     return "\n".join(lines)
 
