@@ -1,0 +1,429 @@
+{
+  "updates": [
+    {
+      "update_id": 41000,
+      "edited_message": {
+        "message_id": 900
+      }
+    },
+    {
+      "update_id": 41001,
+      "message": {
+        "message_id": 3000,
+        "date": 1762488000,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21001,
+          "is_bot": false,
+          "first_name": "Masha"
+        },
+        "text": "Ya segodnya opyat prospanula budilnik i teper delayu vid, chto eto mindful morning."
+      }
+    },
+    {
+      "update_id": 41002,
+      "message": {
+        "message_id": 3001,
+        "date": 1762488042,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21002,
+          "is_bot": false,
+          "first_name": "Roma"
+        },
+        "text": "U menya budilnik zvonil tri raza, a ya vse tri raza delal otvetstvennyy rollback v son."
+      }
+    },
+    {
+      "update_id": 41003,
+      "message": {
+        "message_id": 3002,
+        "date": 1762488110,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21003,
+          "is_bot": false,
+          "first_name": "Lena"
+        },
+        "text": "Vy vse ne lenivye, vy prosto osennie na tri sezona vpered."
+      }
+    },
+    {
+      "update_id": 41004,
+      "message": {
+        "message_id": 3003,
+        "date": 1762488200,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21004,
+          "is_bot": false,
+          "first_name": "Timur"
+        },
+        "text": "Pogoda segodnya kak moodboard trevozhnogo dizaynera: seryy fon i veter s pasivnoy agressiey."
+      }
+    },
+    {
+      "update_id": 41005,
+      "message": {
+        "message_id": 3004,
+        "date": 1762488258,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21005,
+          "is_bot": false,
+          "first_name": "Olya"
+        },
+        "text": "Ya iz-za etoy pogody vmesto progulki vybrala kofe i dramu v golove, klassicheskiy set."
+      }
+    },
+    {
+      "update_id": 41006,
+      "message": {
+        "message_id": 3005,
+        "date": 1762488345,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21006,
+          "is_bot": false,
+          "first_name": "Nikita"
+        },
+        "text": "Vam smeshno, a ya vse-taki kupil abonoment v zal, chtoby dva raza tuda skhodit i chuvstvovat moralnoe prevoshodstvo."
+      }
+    },
+    {
+      "update_id": 41007,
+      "message": {
+        "message_id": 3006,
+        "date": 1762488391,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21001,
+          "is_bot": false,
+          "first_name": "Masha"
+        },
+        "text": "Zal eto dorogaya podpiska na chuvstvo viny, no ya uvazhayu strategiyu."
+      }
+    },
+    {
+      "update_id": 41008,
+      "message": {
+        "message_id": 3007,
+        "date": 1762488460,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21003,
+          "is_bot": false,
+          "first_name": "Lena"
+        },
+        "text": "Ya posle terapii voobsche ne ponyala, ya prozhila insight ili prosto ochen dorogo pogovorila."
+      }
+    },
+    {
+      "update_id": 41009,
+      "message": {
+        "message_id": 3008,
+        "date": 1762488522,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21004,
+          "is_bot": false,
+          "first_name": "Timur"
+        },
+        "text": "Insight eto kogda ty za svoi dengi uznaesh, chto ustal byt soboy, no ochen literaturno."
+      }
+    },
+    {
+      "update_id": 41010,
+      "message": {
+        "message_id": 3009,
+        "date": 1762488600,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21002,
+          "is_bot": false,
+          "first_name": "Roma"
+        },
+        "text": "Ya vot vmesto terapii kupil bilety v Tbilisi na noyabr, budu lechit dushu khachapuri i kholmom."
+      }
+    },
+    {
+      "update_id": 41011,
+      "message": {
+        "message_id": 3010,
+        "date": 1762488668,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21005,
+          "is_bot": false,
+          "first_name": "Olya"
+        },
+        "text": "Esli otpusk ne nachinaetsya frazoy ya sbezhala, eto ne otpusk, a logistika."
+      }
+    },
+    {
+      "update_id": 41012,
+      "message": {
+        "message_id": 3011,
+        "date": 1762488725,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21006,
+          "is_bot": false,
+          "first_name": "Nikita"
+        },
+        "text": "Ya poka ne mogu dazhe v otpusk, u menya kot obidelsya na novyy korm i ustroil domashniy referendum."
+      }
+    },
+    {
+      "update_id": 41013,
+      "message": {
+        "message_id": 3012,
+        "date": 1762488812,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21001,
+          "is_bot": false,
+          "first_name": "Masha"
+        },
+        "text": "Khotela skhodit na svidanie, no posle voprosa kakoy u tebya plan na pyat let ya zakryla prilozhenie kak bag-report."
+      }
+    },
+    {
+      "update_id": 41014,
+      "message": {
+        "message_id": 3013,
+        "date": 1762488890,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21003,
+          "is_bot": false,
+          "first_name": "Lena"
+        },
+        "text": "Moy plan na pyat let eto ne otvechat na vopros pro plan na pyat let, ya uzhe evolyutsionirovala."
+      }
+    },
+    {
+      "update_id": 41015,
+      "message": {
+        "message_id": 3014,
+        "date": 1762488954,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21004,
+          "is_bot": false,
+          "first_name": "Timur"
+        },
+        "text": "Dating-appy seychas kak sobesedovanie bez zarplaty: mnogo etapy, malo smysla, vysokaya ustalost."
+      }
+    },
+    {
+      "update_id": 41016,
+      "message": {
+        "message_id": 3015,
+        "date": 1762489031,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21005,
+          "is_bot": false,
+          "first_name": "Olya"
+        },
+        "text": "Ya vmesto romantiki vchera varila grechku i v kakoy-to moment eto bylo samoe stabilnoe otnoshenie v moey nedele."
+      }
+    },
+    {
+      "update_id": 41017,
+      "message": {
+        "message_id": 3016,
+        "date": 1762489098,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21002,
+          "is_bot": false,
+          "first_name": "Roma"
+        },
+        "text": "Grechka ne ghostit i ne sprashivaet kem ty sebya vidish cherez tri goda, eto silnyy match."
+      }
+    },
+    {
+      "update_id": 41018,
+      "message": {
+        "message_id": 3017,
+        "date": 1762489162,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21006,
+          "is_bot": false,
+          "first_name": "Nikita"
+        },
+        "text": "Segodnya eshche pytalsya gotovit sup po reels, i eto byl ne retsept, a performans o tom, kak ne nado."
+      }
+    },
+    {
+      "update_id": 41019,
+      "message": {
+        "message_id": 3018,
+        "date": 1762489230,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21004,
+          "is_bot": false,
+          "first_name": "Timur"
+        },
+        "text": "Reels v kulinarii eto kogda chelovek s idealnym svetom ubezhdaet tebya, chto luk zharenyy sam soboy."
+      }
+    },
+    {
+      "update_id": 41020,
+      "message": {
+        "message_id": 3019,
+        "date": 1762489301,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21003,
+          "is_bot": false,
+          "first_name": "Lena"
+        },
+        "text": "Mne kazhetsya, my vse prosto khotim tri veshchi: son, deneg i chtoby nikto ne prosil sozvon na voskresene."
+      }
+    },
+    {
+      "update_id": 41021,
+      "message": {
+        "message_id": 3020,
+        "date": 1762489360,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21001,
+          "is_bot": false,
+          "first_name": "Masha"
+        },
+        "text": "Da, vzroslaya zhizn okazyvaetsya ne pro success story, a pro normalno poest i ne rasypatsya psihologicheski."
+      }
+    },
+    {
+      "update_id": 41022,
+      "message": {
+        "message_id": 3021,
+        "date": 1762489422,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21007,
+          "is_bot": false,
+          "first_name": "Maks"
+        },
+        "via_bot": {
+          "id": 99001,
+          "is_bot": true,
+          "first_name": "GifBot"
+        },
+        "text": "skoree by pyatnica"
+      }
+    },
+    {
+      "update_id": 41023,
+      "message": {
+        "message_id": 3022,
+        "date": 1762489477,
+        "chat": {
+          "id": -1005557779991,
+          "type": "supergroup",
+          "title": "Vecherniy Balkon"
+        },
+        "from": {
+          "id": 21002,
+          "is_bot": false,
+          "first_name": "Roma"
+        },
+        "text": "Nu vse"
+      }
+    }
+  ]
+}

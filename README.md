@@ -157,6 +157,8 @@ python3 scripts/debug_summarization.py \
   --batch-size 25
 ```
 
+For a non-work conversational chat mock, use `mocks/telegram_updates.life_chat.sample.json`.
+
 What this script prints:
 
 - filter trace for each update (`accepted`, `duplicate`, `via_bot`, `short_text`, etc.)
